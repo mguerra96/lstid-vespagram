@@ -205,7 +205,7 @@ SPEEDS = [300, 500, 700, 1000, 1500]
 def speed_axis(ax, labels=True, speeds=SPEEDS):
     ax.set_yticks([1e3 / u for u in speeds], [str(u) for u in speeds] if labels else [])
     for u in (CFG.lstid_min_speed, CFG.lstid_max_speed):
-        ax.axhline(1e3 / u, color="0.45", lw=0.4, ls=(0, (3, 2)))
+        ax.axhline(1e3 / u, color="0.15", lw=0.9, ls=(0, (3, 2)))
 
 
 def vespa(ax, r, t0):
@@ -236,7 +236,7 @@ def fig1():
     de = detections()
 
     fig = plt.figure(figsize=(WIDE, 155 * MM))
-    gs = GridSpec(4, 1, height_ratios=[1, 1, 0.6, 1.4], hspace=0.42, figure=fig)
+    gs = GridSpec(4, 1, height_ratios=[1, 1, 0.6, 1.4], hspace=0.55, figure=fig)
     ge = GridSpecFromSubplotSpec(2, 1, subplot_spec=gs[3], height_ratios=[0.32, 1], hspace=0.06)
 
     ax = fig.add_subplot(gs[0])
@@ -262,7 +262,7 @@ def fig1():
         ax.set_xlim(mdates.date2num(t0), mdates.date2num(t1))
         ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%H"))
-        ax.tick_params(labelbottom=False)
+        ax.set_xlabel("UT (h)", labelpad=1)
         ax.set_title(f"{r['lat_lo']:g}–{r['lat_hi']:g}°N", loc="left")
         if i == 0:
             ax.set_ylabel("Speed (m s$^{-1}$)")
