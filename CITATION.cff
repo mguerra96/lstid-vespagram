@@ -20,8 +20,8 @@ identifiers:
 doi: 10.5281/zenodo.23495935
 repository-code: "https://github.com/mguerra96/lstid-vespagram"
 license: MIT
-version: 1.0.0
-date-released: "2026-10-20"
+version: 1.0.1
+date-released: "2026-12-03"
 keywords:
   - LSTID
   - travelling ionospheric disturbances
