@@ -152,7 +152,7 @@ detector unchanged. About two thirds of the 0.02 TECu packets and nearly all tho
 
 The code is archived on Zenodo: [doi:10.5281/zenodo.23495935](https://doi.org/10.5281/zenodo.23495935).
 This DOI always resolves to the latest version; the Zenodo page also lists a DOI for
-each release, to cite the exact version you used (v1.0.0: 10.5281/zenodo.23495936).
+each release, to cite the exact version you used (v1.0.0: 10.5281/zenodo.23495936; v1.0.1, the version that wrote the tables of the data record: 10.5281/zenodo.24788780).
 
 ```
 Guerra, M. lstid-vespagram: LSTID catalogue from GNSS TEC keograms. Zenodo. https://doi.org/10.5281/zenodo.23495935
